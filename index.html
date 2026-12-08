@@ -6,73 +6,166 @@
     <title>Task Manager Extended</title>
     <link rel="stylesheet" href="style.css" />
 </head>
+
 <body>
+
 <header>
     <h1>Task Manager</h1>
-    <p>Student ID: <span id="student-id">YOUR_STUDENT_ID</span></p>
+
+    <p>
+        Student ID:
+        <span id="student-id">YOUR_STUDENT_ID</span>
+    </p>
+
     <nav>
-        <a id="contribution-link" href="contribution.html">Team Contribution</a> |
-        <a id="statistics-link" href="statistics.html">Statistics</a>
+        <a id="contribution-link" href="contribution.html">
+            Team Contribution
+        </a>
+        |
+        <a id="statistics-link" href="statistics.html">
+            Statistics
+        </a>
     </nav>
 </header>
 
 <main>
+
     <p id="status-message" role="status"></p>
 
+    <!-- Categories -->
     <section>
         <h2>Categories</h2>
+
         <form id="category-form">
-            <label for="new-category-name">New Category</label>
-            <input type="text" id="new-category-name" placeholder="e.g. Study" required />
-            <button type="submit">Add Category</button>
+
+            <label for="new-category-name">
+                New Category
+            </label>
+
+            <input
+                type="text"
+                id="new-category-name"
+                placeholder="e.g. Study"
+                required
+            />
+
+            <button type="submit">
+                Add Category
+            </button>
+
         </form>
+
         <ul id="category-list"></ul>
     </section>
 
+    <!-- Task Form -->
     <section>
         <h2>Task Form</h2>
+
         <form id="task-form">
-            <input type="hidden" id="edit-task-id" />
+
+            <input
+                type="hidden"
+                id="edit-task-id"
+            />
+
             <div>
-                <label for="task-title">Title *</label>
-                <input type="text" id="task-title" placeholder="Enter task title" required />
+                <label for="task-title">
+                    Title *
+                </label>
+
+                <input
+                    type="text"
+                    id="task-title"
+                    placeholder="Enter task title"
+                    required
+                />
             </div>
+
             <div>
-                <label for="task-description">Description</label>
-                <input type="text" id="task-description" placeholder="Enter task description" />
+                <label for="task-description">
+                    Description
+                </label>
+
+                <input
+                    type="text"
+                    id="task-description"
+                    placeholder="Enter task description"
+                />
             </div>
+
             <div>
-                <label for="task-category">Category</label>
+                <label for="task-category">
+                    Category
+                </label>
+
                 <select id="task-category">
-                    <option value="">-- No Category --</option>
+                    <option value="">
+                        -- No Category --
+                    </option>
                 </select>
             </div>
-            <button type="submit" id="task-submit">Add Task</button>
-            <button type="button" id="cancel-edit" style="display: none;">Cancel</button>
+
+            <button type="submit" id="task-submit">
+                Add Task
+            </button>
+
+            <button
+                type="button"
+                id="cancel-edit"
+                style="display: none;"
+            >
+                Cancel
+            </button>
+
         </form>
     </section>
 
+    <!-- Filters -->
     <section>
         <h2>Filters</h2>
-        <label for="filter-category">Category:</label>
+
+        <label for="filter-category">
+            Category:
+        </label>
+
         <select id="filter-category">
-            <option value="all">All Categories</option>
+            <option value="all">
+                All Categories
+            </option>
         </select>
 
-        <label for="filter-status">Status:</label>
+        <label for="filter-status">
+            Status:
+        </label>
+
         <select id="filter-status">
-            <option value="all">All Tasks</option>
-            <option value="false">Incomplete</option>
-            <option value="true">Completed</option>
+            <option value="all">
+                All Tasks
+            </option>
+
+            <option value="false">
+                Incomplete
+            </option>
+
+            <option value="true">
+                Completed
+            </option>
         </select>
+
     </section>
 
+    <!-- Tasks -->
     <section>
         <h2>Tasks</h2>
+
         <div id="task-list"></div>
     </section>
+
 </main>
 
-<script src="app.js"></script>
+<!-- IMPORTANT: Correct JavaScript filename -->
+<script src="apps.js"></script>
+
 </body>
 </html>
