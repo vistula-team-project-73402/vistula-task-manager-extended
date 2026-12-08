@@ -1,31 +1,167 @@
-body {
-    font-family: Arial, sans-serif;
-    max-width: 800px;
-    margin: auto;
-    padding: 20px;
+* {
+    box-sizing: border-box;
 }
 
-input {
-    padding: 8px;
-    margin: 5px;
+body {
+    font-family: Arial, sans-serif;
+    max-width: 1000px;
+    margin: auto;
+    padding: 25px;
+    background: #f4f6f9;
+    color: #263445;
+}
+
+header {
+    background: #ffffff;
+    padding: 25px;
+    border-radius: 10px;
+    margin-bottom: 25px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+header h1 {
+    margin-top: 0;
+    color: #2563eb;
+}
+
+nav {
+    margin-top: 15px;
+}
+
+nav a {
+    color: #2563eb;
+    text-decoration: none;
+    font-weight: bold;
+    margin-right: 10px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+section {
+    background: white;
+    padding: 22px;
+    margin-bottom: 22px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.06);
+}
+
+h2 {
+    margin-top: 0;
+    color: #263445;
+}
+
+input,
+select {
+    padding: 11px;
+    margin: 7px 5px;
+    border: 1px solid #d1d5db;
+    border-radius: 6px;
+    font-size: 14px;
+    max-width: 100%;
+}
+
+input:focus,
+select:focus {
+    outline: 2px solid #93c5fd;
+    border-color: #2563eb;
+}
+
+label {
+    font-weight: bold;
+    display: inline-block;
+    margin: 8px 0;
 }
 
 button {
-    padding: 8px 12px;
+    padding: 10px 15px;
     margin: 5px;
     cursor: pointer;
+    background: #2563eb;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    font-size: 14px;
+}
+
+button:hover {
+    background: #1d4ed8;
+}
+
+#cancel-edit {
+    background: #6b7280;
+}
+
+#cancel-edit:hover {
+    background: #4b5563;
+}
+
+#status-message {
+    font-weight: bold;
+}
+
+#category-list {
+    padding-left: 25px;
+}
+
+#category-list li {
+    padding: 6px;
+    margin: 4px 0;
 }
 
 .task-item {
-    border: 1px solid #ddd;
-    padding: 10px;
-    margin-top: 10px;
+    background: #ffffff;
+    border: 1px solid #e5e7eb;
+    padding: 18px;
+    margin-top: 15px;
+    border-radius: 9px;
 }
 
 .task-title {
     font-weight: bold;
+    font-size: 18px;
+}
+
+.task-description {
+    color: #555;
+}
+
+.task-category {
+    color: #2563eb;
+    font-weight: bold;
 }
 
 .task-status {
-    color: blue;
+    color: #16a34a;
+    font-weight: bold;
+}
+
+.task-actions {
+    margin-top: 12px;
+}
+
+.task-actions button {
+    margin: 4px;
+}
+
+@media (max-width: 600px) {
+    body {
+        padding: 12px;
+    }
+
+    header,
+    section {
+        padding: 16px;
+    }
+
+    input,
+    select {
+        width: 100%;
+        margin: 7px 0;
+    }
+
+    button {
+        margin: 5px 2px;
+    }
 }
